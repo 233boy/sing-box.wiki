@@ -164,6 +164,17 @@ Just My Socks 详细图文购买教程
 </tr>
 
 <tr>
+<td align="center"><strong>限时推荐，CN2 GIA</strong></td>
+<td align="center">1 核</td>
+<td align="center">1GB</td>
+<td align="center">20 GB</td>
+<td align="center">2.5G</td>
+<td align="center">1000GB / 月</td>
+<td align="center"><strong>$39 / 年</strong></td>
+<td align="center"><a href="https://on.affpass.com/go/bwg/156" target="_blank">购买</a></td>
+</tr>
+
+<tr>
 <td align="center"><strong>限时推荐，日本东京</strong></td>
 <td align="center">1 核</td>
 <td align="center">1GB</td>
@@ -678,6 +689,17 @@ Just My Socks 详细图文购买教程
 </thead>
 
 <tbody>
+<tr>
+<td align="center"><strong>限时推荐，CN2 GIA</strong></td>
+<td align="center">1 核</td>
+<td align="center">1GB</td>
+<td align="center">20 GB</td>
+<td align="center">2.5G</td>
+<td align="center">1000GB / 月</td>
+<td align="center"><strong>$39 / 年</strong></td>
+<td align="center"><a href="https://on.affpass.com/go/bwg/156" target="_blank">购买</a></td>
+</tr>
+
 <tr>
 <td align="center"><strong>限时推荐，日本东京</strong></td>
 <td align="center">1 核</td>
