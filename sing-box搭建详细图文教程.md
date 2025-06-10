@@ -362,6 +362,17 @@ Just My Socks 详细图文购买教程
 </tr>
 
 <tr>
+<td align="center">CN2 GIA</td>
+<td align="center">12 核</td>
+<td align="center">64 GB</td>
+<td align="center">1280 GB</td>
+<td align="center"><strong>10 G</strong></td>
+<td align="center">20000GB / 月</td>
+<td align="center">$899 / 月</td>
+<td align="center"><a href="https://on.affpass.com/go/bwg/161" target="_blank">购买</a></td>
+</tr>
+
+<tr>
 <td align="center">-</td>
 <td align="center">-</td>
 <td align="center">-</td>
