@@ -82,7 +82,7 @@ Socks</p>
 <p><a href="https://on.affpass.com/go/jms" target="_blank">Just My Socks</a> 是搬瓦工提供的 Shadowsocks &amp; V2Ray 服务，不怕跑路，非国人商家，无须担心 IP 被墙问题。</p>
 
 <p>购买教程：
-<a href="https://bwgjms.com/post/how-to-buy-justmysocks/" target="_blank">
+<a href="https://github.com/233boy/v2ray/wiki/justmysocks%e8%af%a6%e7%bb%86%e5%9b%be%e6%96%87%e8%b4%ad%e4%b9%b0%e6%95%99%e7%a8%8b" target="_blank">
 Just My Socks 详细图文购买教程  
 </a>
 </p>
@@ -914,6 +914,16 @@ Just My Socks 详细图文购买教程
 <p>安装命令如下：</p>
 <pre><code>wget https://github.com/233boy/sing-box/archive/main.tar.gz -O sing-box-main.tar.gz;tar -zxvf sing-box-main.tar.gz;cd sing-box-main;chmod +x i*;./i* -l</code></pre>
 <p>记得要把安装命令中的 <code>233boy</code> 更改成你的 Github 用户名</p>
+
+<h2 id="机场备用">机场备用</h2>
+
+<p>为防止自建节点不可用，推荐购买一个机场作为备用方案，以防止失联</p>
+
+<p>机场推荐： <a href="https://github.com/233boy/v2ray/wiki/justmysocks详细图文购买教程" target="_blank">Just My Socks</a></p>
+
+<p><a href="https://github.com/233boy/v2ray/wiki/justmysocks详细图文购买教程" target="_blank">Just My Socks</a> 是搬瓦工提供的服务，不怕跑路，非国人商家，无须担心 IP 被墙问题。</p>
+
+<p>购买教程：<a href="https://github.com/233boy/v2ray/wiki/justmysocks详细图文购买教程" target="_blank">Just My Socks 详细图文购买教程</a></p>
 
 <h2 id="关注我们">关注我们</h2>
 
