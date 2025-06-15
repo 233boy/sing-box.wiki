@@ -168,7 +168,7 @@ Just My Socks 详细图文购买教程
 <td align="center">1 核</td>
 <td align="center">1GB</td>
 <td align="center">20 GB</td>
-<td align="center">1G</td>
+<td align="center">2.5G</td>
 <td align="center">500GB / 月</td>
 <td align="center"><strong>$79 / 年</strong></td>
 <td align="center"><a href="https://on.affpass.com/go/bwg/162" target="_blank">购买</a></td>
@@ -727,7 +727,7 @@ Just My Socks 详细图文购买教程
 <td align="center">1 核</td>
 <td align="center">1GB</td>
 <td align="center">20 GB</td>
-<td align="center">1G</td>
+<td align="center">2.5G</td>
 <td align="center">500GB / 月</td>
 <td align="center"><strong>$79 / 年</strong></td>
 <td align="center"><a href="https://on.affpass.com/go/bwg/162" target="_blank">购买</a></td>
