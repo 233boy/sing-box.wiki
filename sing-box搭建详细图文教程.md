@@ -164,13 +164,13 @@ Just My Socks 详细图文购买教程
 </tr>
 
 <tr>
-<td align="center"><strong>限时推荐，三网优化</strong></td>
+<td align="center"><strong>三网优化</strong></td>
 <td align="center">2 核</td>
 <td align="center">1GB</td>
 <td align="center">20 GB</td>
 <td align="center">2.5G</td>
 <td align="center">1000GB / 月</td>
-<td align="center"><strong>$23.99 / 月</strong></td>
+<td align="center"><strong>$65.89 / 季</strong></td>
 <td align="center"><a href="https://on.affpass.com/go/bwg/164" target="_blank">购买</a></td>
 </tr>
 
@@ -282,6 +282,116 @@ Just My Socks 详细图文购买教程
 <td align="center">2000GB / 月</td>
 <td align="center"><strong>$79.99 / 年</strong></td>
 <td align="center"><a href="https://on.affpass.com/go/bwg/146" target="_blank">购买</a></td>
+</tr>
+
+<tr>
+<td align="center">-</td>
+<td align="center">-</td>
+<td align="center">-</td>
+<td align="center">-</td>
+<td align="center">-</td>
+<td align="center">-</td>
+<td align="center">-</td>
+<td align="center">-</td>
+</tr>
+
+<tr>
+<td align="center"><strong>三网优化</strong></td>
+<td align="center">2 核</td>
+<td align="center">1GB</td>
+<td align="center">20 GB</td>
+<td align="center">2.5G</td>
+<td align="center">1000GB / 月</td>
+<td align="center"><strong>$65.89 / 季</strong></td>
+<td align="center"><a href="https://on.affpass.com/go/bwg/164" target="_blank">购买</a></td>
+</tr>
+
+<tr>
+<td align="center"><strong>三网优化</strong></td>
+<td align="center">3 核</td>
+<td align="center">2GB</td>
+<td align="center">40 GB</td>
+<td align="center">2.5G</td>
+<td align="center">2000GB / 月</td>
+<td align="center"><strong>$116.99 / 季</strong></td>
+<td align="center"><a href="https://on.affpass.com/go/bwg/165" target="_blank">购买</a></td>
+</tr>
+
+<tr>
+<td align="center"><strong>三网优化</strong></td>
+<td align="center">4 核</td>
+<td align="center">4GB</td>
+<td align="center">80 GB</td>
+<td align="center">2.5G</td>
+<td align="center">3000GB / 月</td>
+<td align="center"><strong>$69.99 / 月</strong></td>
+<td align="center"><a href="https://on.affpass.com/go/bwg/166" target="_blank">购买</a></td>
+</tr>
+
+<tr>
+<td align="center"><strong>三网优化</strong></td>
+<td align="center">6 核</td>
+<td align="center">8GB</td>
+<td align="center">160 GB</td>
+<td align="center"><strong>5G</strong></td>
+<td align="center">5000GB / 月</td>
+<td align="center"><strong>$109.99 / 月</strong></td>
+<td align="center"><a href="https://on.affpass.com/go/bwg/167" target="_blank">购买</a></td>
+</tr>
+
+<tr>
+<td align="center"><strong>三网优化</strong></td>
+<td align="center">8 核</td>
+<td align="center">16GB</td>
+<td align="center">320 GB</td>
+<td align="center"><strong>5G</strong></td>
+<td align="center">8000GB / 月</td>
+<td align="center"><strong>$199.99 / 月</strong></td>
+<td align="center"><a href="https://on.affpass.com/go/bwg/168" target="_blank">购买</a></td>
+</tr>
+
+<tr>
+<td align="center"><strong>三网优化</strong></td>
+<td align="center">10 核</td>
+<td align="center">32GB</td>
+<td align="center">640 GB</td>
+<td align="center"><strong>10G</strong></td>
+<td align="center">10000GB / 月</td>
+<td align="center"><strong>$369.99 / 月</strong></td>
+<td align="center"><a href="https://on.affpass.com/go/bwg/169" target="_blank">购买</a></td>
+</tr>
+
+<tr>
+<td align="center"><strong>三网优化</strong></td>
+<td align="center">12 核</td>
+<td align="center">64GB</td>
+<td align="center">1280 GB</td>
+<td align="center"><strong>10G</strong></td>
+<td align="center">12000GB / 月</td>
+<td align="center"><strong>$699.99 / 月</strong></td>
+<td align="center"><a href="https://on.affpass.com/go/bwg/170" target="_blank">购买</a></td>
+</tr>
+
+<tr>
+<td align="center"><strong>三网优化</strong></td>
+<td align="center">12 核</td>
+<td align="center">64GB</td>
+<td align="center">1280 GB</td>
+<td align="center"><strong>10G</strong></td>
+<td align="center">15000GB / 月</td>
+<td align="center"><strong>$879.99 / 月</strong></td>
+<td align="center"><a href="https://on.affpass.com/go/bwg/171" target="_blank">购买</a></td>
+</tr>
+
+<tr>
+<td align="center"><strong>三网优化</strong></td>
+<td align="center">12 核</td>
+<td align="center">64GB</td>
+<td align="center">1280 GB</td>
+<td align="center"><strong>10G</strong></td>
+<td align="center">20000GB / 月</td>
+<td align="center"><strong>$1159.99 / 月</strong></td>
+<td align="center"><a href="https://on.affpass.com/go/bwg/172" target="_blank">购买</a></td>
 </tr>
 
 <tr>
@@ -745,7 +855,7 @@ Just My Socks 详细图文购买教程
 
 <tbody>
 <tr>
-<td align="center"><strong>限时推荐，三网优化</strong></td>
+<td align="center"><strong>三网优化</strong></td>
 <td align="center">2 核</td>
 <td align="center">1GB</td>
 <td align="center">20 GB</td>
