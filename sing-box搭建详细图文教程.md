@@ -1,9 +1,9 @@
 <div class="post-content">
-<p>使用233boy sing-box 一键脚本快速搭建 REALITY、Hysteria2、TUIC、Trojan、VLESS-WS-TLS等协议使用。</p>
+<p>使用233boy sing-box 一键脚本快速搭建 REALITY、Hysteria2、TUIC、Trojan、VLESS-WS-TLS等协议翻墙使用。</p>
 
 <h2 id="前言">前言</h2>
 
-<p>此 sing-box 教程完完全全是为小白准备的，从购买 VPS 到使用 SSH 登录并使用 sing-box 一键安装脚本配置 sing-box</p>
+<p>此 sing-box 翻墙教程完完全全是为小白准备的，从购买 VPS 到使用 SSH 登录并使用 sing-box 一键安装脚本配置 sing-box</p>
 
 <p>详细的图文教程确保你可以百分百成功搭建 sing-box 使用，哪怕你是第一次接触这些陌生的东西。</p>
 
