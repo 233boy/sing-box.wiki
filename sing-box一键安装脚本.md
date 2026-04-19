@@ -21,6 +21,7 @@
 <li>一键添加 VLESS-REALITY (默认)<br /></li>
 <li>一键添加 TUIC<br /></li>
 <li>一键添加 Trojan<br /></li>
+<li>一键添加 AnyTLS<br /></li>
 <li>一键添加 Hysteria2<br /></li>
 <li>一键添加 Shadowsocks 2022<br /></li>
 <li>一键添加 VMess-(TCP/HTTP/QUIC)<br /></li>
@@ -335,6 +336,21 @@ Just My Socks 详细图文购买教程
 <li><p><code>sb add trojan</code></p></li>
 
 <li><p><code>sb add trojan 443</code> -&gt; 端口使用 443</p></li>
+</ul>
+
+<p>&ndash;</p>
+
+<p>添加一个 AnyTLS 配置<br />
+可选参数：端口，密码，域名<br />
+用法: <code>sb add anytls [port] [password] [domain]</code><br />
+举例:</p>
+
+<ul>
+<li><p><code>sb add anytls</code></p></li>
+
+<li><p><code>sb add anytls 443</code> -&gt; 端口使用 443</p></li>
+
+<li><p><code>sb add anytls 443 auto 233boy.com</code> -&gt; 端口使用 443，密码自动生成，域名使用 233boy.com</p></li>
 </ul>
 
 <p>&ndash;</p>
