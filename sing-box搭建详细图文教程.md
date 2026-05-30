@@ -53,11 +53,7 @@ Xshell 是一个 SSH 客户端，要登录 VPS，当然需要 SSH 客户端<br /
 
 <p><a href="https://on.affpass.com/go/jms" target="_blank">Just My Socks</a> 是搬瓦工提供的服务，不怕跑路，非国人商家，无须担心 IP 被墙问题。</p>
 
-<p>购买教程：
-<a href="https://github.com/233boy/v2ray/wiki/justmysocks%e8%af%a6%e7%bb%86%e5%9b%be%e6%96%87%e8%b4%ad%e4%b9%b0%e6%95%99%e7%a8%8b" target="_blank">
-Just My Socks 详细图文购买教程  
-</a>
-</p>
+<p>购买教程：<a href="https://github.com/233boy/v2ray/wiki/justmysocks详细图文购买教程" target="_blank">Just My Socks 详细图文购买教程</a></p>
 
 <h2 id="购买一个vps">购买一个VPS</h2>
 
@@ -69,7 +65,7 @@ Just My Socks 详细图文购买教程
 
 <p>搬瓦工是一个对中国用户极度友好的 VPS 商家，有香港，CN2 GIA 优化线路，并且支持支付宝付款，当然也是支持退款的！</p>
 
-<p>推荐购买的搬瓦工套餐如下</p>
+<p>推荐购买的搬瓦工套餐如下，备注，按住 <code>Ctrl</code> 键点击购买链接即可在新窗口打开。</p>
 
 <table>
 <thead>
@@ -89,7 +85,7 @@ Just My Socks 详细图文购买教程
 <tr>
 <td align="center">香港</td>
 <td align="center">2 核</td>
-<td align="center">2048 MB</td>
+<td align="center">2G</td>
 <td align="center">40 GB</td>
 <td align="center">1 G</td>
 <td align="center">500GB / 月</td>
@@ -100,7 +96,7 @@ Just My Socks 详细图文购买教程
 <tr>
 <td align="center">香港</td>
 <td align="center">4 核</td>
-<td align="center">4096 MB</td>
+<td align="center">4G</td>
 <td align="center">80 GB</td>
 <td align="center">1 G</td>
 <td align="center">1000GB / 月</td>
@@ -111,7 +107,7 @@ Just My Socks 详细图文购买教程
 <tr>
 <td align="center">香港</td>
 <td align="center">6 核</td>
-<td align="center">8192 MB</td>
+<td align="center">8G</td>
 <td align="center">160 GB</td>
 <td align="center">1 G</td>
 <td align="center">2000GB / 月</td>
@@ -122,7 +118,7 @@ Just My Socks 详细图文购买教程
 <tr>
 <td align="center">香港</td>
 <td align="center">8 核</td>
-<td align="center">16384 MB</td>
+<td align="center">16G</td>
 <td align="center">320 GB</td>
 <td align="center">1 G</td>
 <td align="center">4000GB / 月</td>
@@ -133,7 +129,7 @@ Just My Socks 详细图文购买教程
 <tr>
 <td align="center">香港</td>
 <td align="center">10 核</td>
-<td align="center">32768 MB</td>
+<td align="center">32G</td>
 <td align="center">640 GB</td>
 <td align="center">1 G</td>
 <td align="center">6000GB / 月</td>
@@ -144,7 +140,7 @@ Just My Socks 详细图文购买教程
 <tr>
 <td align="center">香港</td>
 <td align="center">12 核</td>
-<td align="center">65536 MB</td>
+<td align="center">64G</td>
 <td align="center">1280 GB</td>
 <td align="center">1 G</td>
 <td align="center">8000GB / 月</td>
@@ -164,124 +160,69 @@ Just My Socks 详细图文购买教程
 </tr>
 
 <tr>
-<td align="center"><strong>三网优化</strong></td>
+<td align="center">新加坡</td>
 <td align="center">2 核</td>
-<td align="center">1GB</td>
-<td align="center">20 GB</td>
-<td align="center">2.5G</td>
-<td align="center">1000GB / 月</td>
-<td align="center"><strong>$65.89 / 季</strong></td>
-<td align="center"><a href="https://on.affpass.com/go/bwg/164" target="_blank">购买</a></td>
-</tr>
-
-<tr>
-<td align="center"><strong>限时推荐，普通线路</strong></td>
-<td align="center">1 核</td>
-<td align="center">1GB</td>
-<td align="center">20 GB</td>
-<td align="center">1G</td>
-<td align="center">1000GB / 月</td>
-<td align="center"><strong>$19 / 年</strong></td>
-<td align="center"><a href="https://on.affpass.com/go/bwg/158" target="_blank">购买</a></td>
-</tr>
-
-<tr>
-<td align="center"><strong>限时推荐，日本东京</strong></td>
-<td align="center">2 核</td>
-<td align="center">2GB</td>
+<td align="center">2G</td>
 <td align="center">40 GB</td>
-<td align="center">5G</td>
-<td align="center">1000GB / 月</td>
-<td align="center"><strong>$99 / 年</strong></td>
-<td align="center"><a href="https://on.affpass.com/go/bwg/163" target="_blank">购买</a></td>
-</tr>
-
-<tr>
-<td align="center"><strong>限时推荐，CN2 GIA</strong></td>
-<td align="center">1 核</td>
-<td align="center">1GB</td>
-<td align="center">20 GB</td>
-<td align="center">2.5G</td>
-<td align="center">1000GB / 月</td>
-<td align="center"><strong>$39 / 年</strong></td>
-<td align="center"><a href="https://on.affpass.com/go/bwg/159" target="_blank">购买</a></td>
-</tr>
-
-<tr>
-<td align="center"><strong>限时推荐，CN2 GIA</strong></td>
-<td align="center">2 核</td>
-<td align="center">2GB</td>
-<td align="center">40 GB</td>
-<td align="center">2.5G</td>
-<td align="center">2000GB / 月</td>
-<td align="center"><strong>$49 / 年</strong></td>
-<td align="center"><a href="https://on.affpass.com/go/bwg/157" target="_blank">购买</a></td>
-</tr>
-
-<tr>
-<td align="center"><strong>限时推荐，CN2 GIA</strong></td>
-<td align="center">1 核</td>
-<td align="center">1GB</td>
-<td align="center">20 GB</td>
-<td align="center">2.5G</td>
-<td align="center">1000GB / 月</td>
-<td align="center"><strong>$53 / 年</strong></td>
-<td align="center"><a href="https://on.affpass.com/go/bwg/149" target="_blank">购买</a></td>
-</tr>
-
-<tr>
-<td align="center"><strong>限时推荐，CN2 GIA</strong></td>
-<td align="center">1 核</td>
-<td align="center">1.5GB</td>
-<td align="center">30 GB</td>
-<td align="center">2.5G</td>
-<td align="center">1500GB / 月</td>
-<td align="center"><strong>$45 / 年</strong></td>
-<td align="center"><a href="https://on.affpass.com/go/bwg/153" target="_blank">购买</a></td>
-</tr>
-
-<tr>
-<td align="center"><strong>限时推荐，CN2 GIA</strong></td>
-<td align="center">1 核</td>
-<td align="center">768MB</td>
-<td align="center">15 GB</td>
-<td align="center">1.5G</td>
-<td align="center">768GB / 月</td>
-<td align="center"><strong>$38 / 年</strong></td>
-<td align="center"><a href="https://on.affpass.com/go/bwg/145" target="_blank">购买</a></td>
-</tr>
-
-<tr>
-<td align="center"><strong>限时推荐，CN2 GIA</strong></td>
-<td align="center">1 核</td>
-<td align="center">512MB</td>
-<td align="center">10 GB</td>
-<td align="center">1G</td>
+<td align="center">1.5 G</td>
 <td align="center">500GB / 月</td>
-<td align="center"><strong>$49.99 / 年</strong></td>
-<td align="center"><a href="https://on.affpass.com/go/bwg/94" target="_blank">购买</a></td>
+<td align="center"><strong>$49.99 / 月</strong></td>
+<td align="center"><a href="https://on.affpass.com/go/bwg/173" target="_blank">购买</a></td>
 </tr>
 
 <tr>
-<td align="center"><strong>限时推荐，CN2 GIA</strong></td>
-<td align="center">2 核</td>
-<td align="center">2GB</td>
-<td align="center">40 GB</td>
-<td align="center">2.5G</td>
+<td align="center">新加坡</td>
+<td align="center">4 核</td>
+<td align="center">4G</td>
+<td align="center">80 GB</td>
+<td align="center">1.5 G</td>
 <td align="center">1000GB / 月</td>
-<td align="center"><strong>$89.90 / 年</strong></td>
-<td align="center"><a href="https://on.affpass.com/go/bwg/132" target="_blank">购买</a></td>
+<td align="center">$86.99 / 月</td>
+<td align="center"><a href="https://on.affpass.com/go/bwg/174" target="_blank">购买</a></td>
 </tr>
 
 <tr>
-<td align="center"><strong>限时推荐，日本软银</strong></td>
-<td align="center">2 核</td>
-<td align="center">2GB</td>
-<td align="center">40 GB</td>
-<td align="center">2.5G</td>
+<td align="center">新加坡</td>
+<td align="center">6 核</td>
+<td align="center">8G</td>
+<td align="center">160 GB</td>
+<td align="center">2.5 G</td>
 <td align="center">2000GB / 月</td>
-<td align="center"><strong>$79.99 / 年</strong></td>
-<td align="center"><a href="https://on.affpass.com/go/bwg/146" target="_blank">购买</a></td>
+<td align="center">$165.99 / 月</td>
+<td align="center"><a href="https://on.affpass.com/go/bwg/175" target="_blank">购买</a></td>
+</tr>
+
+<tr>
+<td align="center">新加坡</td>
+<td align="center">8 核</td>
+<td align="center">16G</td>
+<td align="center">320 GB</td>
+<td align="center">2.5 G</td>
+<td align="center">4000GB / 月</td>
+<td align="center">$329.99 / 月</td>
+<td align="center"><a href="https://on.affpass.com/go/bwg/176" target="_blank">购买</a></td>
+</tr>
+
+<tr>
+<td align="center">新加坡</td>
+<td align="center">10 核</td>
+<td align="center">32G</td>
+<td align="center">640 GB</td>
+<td align="center">5 G</td>
+<td align="center">6000GB / 月</td>
+<td align="center">$549.99 / 月</td>
+<td align="center"><a href="https://on.affpass.com/go/bwg/177" target="_blank">购买</a></td>
+</tr>
+
+<tr>
+<td align="center">新加坡</td>
+<td align="center">12 核</td>
+<td align="center">64G</td>
+<td align="center">1280 GB</td>
+<td align="center">5 G</td>
+<td align="center">8000GB / 月</td>
+<td align="center">$1059.99 / 月</td>
+<td align="center"><a href="https://on.affpass.com/go/bwg/178" target="_blank">购买</a></td>
 </tr>
 
 <tr>
@@ -296,7 +237,161 @@ Just My Socks 详细图文购买教程
 </tr>
 
 <tr>
-<td align="center"><strong>三网优化</strong></td>
+<td align="center">日本大阪</td>
+<td align="center">2 核</td>
+<td align="center">2 GB</td>
+<td align="center">40 GB</td>
+<td align="center">1.5G</td>
+<td align="center">500GB / 月</td>
+<td align="center"><strong>$49.99 / 月</strong></td>
+<td align="center"><a href="https://on.affpass.com/go/bwg/134" target="_blank">购买</a></td>
+</tr>
+
+<tr>
+<td align="center">日本大阪</td>
+<td align="center">4 核</td>
+<td align="center">4 GB</td>
+<td align="center">80 GB</td>
+<td align="center">1.5G</td>
+<td align="center">1000GB / 月</td>
+<td align="center">$86.99 / 月</td>
+<td align="center"><a href="https://on.affpass.com/go/bwg/135" target="_blank">购买</a></td>
+</tr>
+
+<tr>
+<td align="center">日本大阪</td>
+<td align="center">6 核</td>
+<td align="center">8 GB</td>
+<td align="center">160 GB</td>
+<td align="center">1.5G</td>
+<td align="center">2000GB / 月</td>
+<td align="center">$165.99 / 月</td>
+<td align="center"><a href="https://on.affpass.com/go/bwg/136" target="_blank">购买</a></td>
+</tr>
+
+<tr>
+<td align="center">日本大阪</td>
+<td align="center">8 核</td>
+<td align="center">16 GB</td>
+<td align="center">320 GB</td>
+<td align="center">1.5 G</td>
+<td align="center">4000GB / 月</td>
+<td align="center">$329.99 / 月</td>
+<td align="center"><a href="https://on.affpass.com/go/bwg/137" target="_blank">购买</a></td>
+</tr>
+
+<tr>
+<td align="center">日本大阪</td>
+<td align="center">10 核</td>
+<td align="center">32G</td>
+<td align="center">640 GB</td>
+<td align="center">1.5 G</td>
+<td align="center">6000GB / 月</td>
+<td align="center">$549.99 / 月</td>
+<td align="center"><a href="https://on.affpass.com/go/bwg/138" target="_blank">购买</a></td>
+</tr>
+
+<tr>
+<td align="center">日本大阪</td>
+<td align="center">12 核</td>
+<td align="center">64G</td>
+<td align="center">1280 GB</td>
+<td align="center">1.5 G</td>
+<td align="center">8000GB / 月</td>
+<td align="center">$1059.99 / 月</td>
+<td align="center"><a href="https://on.affpass.com/go/bwg/139" target="_blank">购买</a></td>
+</tr>
+
+<tr>
+<td align="center">-</td>
+<td align="center">-</td>
+<td align="center">-</td>
+<td align="center">-</td>
+<td align="center">-</td>
+<td align="center">-</td>
+<td align="center">-</td>
+<td align="center">-</td>
+</tr>
+
+<tr>
+<td align="center">日本东京</td>
+<td align="center">2 核</td>
+<td align="center">2 GB</td>
+<td align="center">40 GB</td>
+<td align="center">1.2 G</td>
+<td align="center">500GB / 月</td>
+<td align="center"><strong>$89.99 / 月</strong></td>
+<td align="center"><a href="https://on.affpass.com/go/bwg/108" target="_blank">购买</a></td>
+</tr>
+
+<tr>
+<td align="center">日本东京</td>
+<td align="center">4 核</td>
+<td align="center">4 GB</td>
+<td align="center">80 GB</td>
+<td align="center">1.2 G</td>
+<td align="center">1000GB / 月</td>
+<td align="center">$159.99 / 月</td>
+<td align="center"><a href="https://on.affpass.com/go/bwg/109" target="_blank">购买</a></td>
+</tr>
+
+<tr>
+<td align="center">日本东京</td>
+<td align="center">6 核</td>
+<td align="center">8 GB</td>
+<td align="center">160 GB</td>
+<td align="center">1.2G</td>
+<td align="center">2000GB / 月</td>
+<td align="center">$299.99 / 月</td>
+<td align="center"><a href="https://on.affpass.com/go/bwg/110" target="_blank">购买</a></td>
+</tr>
+
+<tr>
+<td align="center">日本东京</td>
+<td align="center">8 核</td>
+<td align="center">16 GB</td>
+<td align="center">320 GB</td>
+<td align="center">1.2 G</td>
+<td align="center">4000GB / 月</td>
+<td align="center">$589.99 / 月</td>
+<td align="center"><a href="https://on.affpass.com/go/bwg/111" target="_blank">购买</a></td>
+</tr>
+
+<tr>
+<td align="center">日本东京</td>
+<td align="center">10 核</td>
+<td align="center">32G</td>
+<td align="center">640 GB</td>
+<td align="center">1.2 G</td>
+<td align="center">6000GB / 月</td>
+<td align="center">$989.99 / 月</td>
+<td align="center"><a href="https://on.affpass.com/go/bwg/123" target="_blank">购买</a></td>
+</tr>
+
+<tr>
+<td align="center">日本东京</td>
+<td align="center">12 核</td>
+<td align="center">64G</td>
+<td align="center">1280 GB</td>
+<td align="center">1.2 G</td>
+<td align="center">8000GB / 月</td>
+<td align="center">$1889.99 / 月</td>
+<td align="center"><a href="https://on.affpass.com/go/bwg/125" target="_blank">购买</a></td>
+</tr>
+
+<tr>
+<td align="center">-</td>
+<td align="center">-</td>
+<td align="center">-</td>
+<td align="center">-</td>
+<td align="center">-</td>
+<td align="center">-</td>
+<td align="center">-</td>
+<td align="center">-</td>
+</tr>
+
+<tr>
+<td align="center">美国三网优化</td>
 <td align="center">2 核</td>
 <td align="center">1GB</td>
 <td align="center">20 GB</td>
@@ -307,90 +402,90 @@ Just My Socks 详细图文购买教程
 </tr>
 
 <tr>
-<td align="center"><strong>三网优化</strong></td>
+<td align="center">美国三网优化</td>
 <td align="center">3 核</td>
 <td align="center">2GB</td>
 <td align="center">40 GB</td>
 <td align="center">2.5G</td>
 <td align="center">2000GB / 月</td>
-<td align="center"><strong>$116.99 / 季</strong></td>
+<td align="center">$116.99 / 季</td>
 <td align="center"><a href="https://on.affpass.com/go/bwg/165" target="_blank">购买</a></td>
 </tr>
 
 <tr>
-<td align="center"><strong>三网优化</strong></td>
+<td align="center">美国三网优化</td>
 <td align="center">4 核</td>
 <td align="center">4GB</td>
 <td align="center">80 GB</td>
 <td align="center">2.5G</td>
 <td align="center">3000GB / 月</td>
-<td align="center"><strong>$69.99 / 月</strong></td>
+<td align="center">$69.99 / 月</td>
 <td align="center"><a href="https://on.affpass.com/go/bwg/166" target="_blank">购买</a></td>
 </tr>
 
 <tr>
-<td align="center"><strong>三网优化</strong></td>
+<td align="center">美国三网优化</td>
 <td align="center">6 核</td>
 <td align="center">8GB</td>
 <td align="center">160 GB</td>
-<td align="center"><strong>5G</strong></td>
+<td align="center">5G</td>
 <td align="center">5000GB / 月</td>
-<td align="center"><strong>$109.99 / 月</strong></td>
+<td align="center">$109.99 / 月</td>
 <td align="center"><a href="https://on.affpass.com/go/bwg/167" target="_blank">购买</a></td>
 </tr>
 
 <tr>
-<td align="center"><strong>三网优化</strong></td>
+<td align="center">美国三网优化</td>
 <td align="center">8 核</td>
 <td align="center">16GB</td>
 <td align="center">320 GB</td>
-<td align="center"><strong>5G</strong></td>
+<td align="center">5G</td>
 <td align="center">8000GB / 月</td>
-<td align="center"><strong>$199.99 / 月</strong></td>
+<td align="center">$199.99 / 月</td>
 <td align="center"><a href="https://on.affpass.com/go/bwg/168" target="_blank">购买</a></td>
 </tr>
 
 <tr>
-<td align="center"><strong>三网优化</strong></td>
+<td align="center">美国三网优化</td>
 <td align="center">10 核</td>
 <td align="center">32GB</td>
 <td align="center">640 GB</td>
-<td align="center"><strong>10G</strong></td>
+<td align="center">10G</td>
 <td align="center">10000GB / 月</td>
-<td align="center"><strong>$369.99 / 月</strong></td>
+<td align="center">$369.99 / 月</td>
 <td align="center"><a href="https://on.affpass.com/go/bwg/169" target="_blank">购买</a></td>
 </tr>
 
 <tr>
-<td align="center"><strong>三网优化</strong></td>
+<td align="center">美国三网优化</td>
 <td align="center">12 核</td>
 <td align="center">64GB</td>
 <td align="center">1280 GB</td>
-<td align="center"><strong>10G</strong></td>
+<td align="center">10G</td>
 <td align="center">12000GB / 月</td>
-<td align="center"><strong>$699.99 / 月</strong></td>
+<td align="center">$699.99 / 月</td>
 <td align="center"><a href="https://on.affpass.com/go/bwg/170" target="_blank">购买</a></td>
 </tr>
 
 <tr>
-<td align="center"><strong>三网优化</strong></td>
+<td align="center">美国三网优化</td>
 <td align="center">12 核</td>
 <td align="center">64GB</td>
 <td align="center">1280 GB</td>
-<td align="center"><strong>10G</strong></td>
+<td align="center">10G</td>
 <td align="center">15000GB / 月</td>
-<td align="center"><strong>$879.99 / 月</strong></td>
+<td align="center">$879.99 / 月</td>
 <td align="center"><a href="https://on.affpass.com/go/bwg/171" target="_blank">购买</a></td>
 </tr>
 
 <tr>
-<td align="center"><strong>三网优化</strong></td>
+<td align="center">美国三网优化</td>
 <td align="center">12 核</td>
 <td align="center">64GB</td>
 <td align="center">1280 GB</td>
-<td align="center"><strong>10G</strong></td>
+<td align="center">10G</td>
 <td align="center">20000GB / 月</td>
-<td align="center"><strong>$1159.99 / 月</strong></td>
+<td align="center">$1159.99 / 月</td>
 <td align="center"><a href="https://on.affpass.com/go/bwg/172" target="_blank">购买</a></td>
 </tr>
 
@@ -410,7 +505,7 @@ Just My Socks 详细图文购买教程
 <td align="center">2 核</td>
 <td align="center">1 GB</td>
 <td align="center">20 GB</td>
-<td align="center"><strong>2.5 G</strong></td>
+<td align="center">2.5 G</td>
 <td align="center">1000GB / 月</td>
 <td align="center"><strong>$49.99 / 季</strong></td>
 <td align="center"><a href="https://on.affpass.com/go/bwg/87" target="_blank">购买</a></td>
@@ -421,7 +516,7 @@ Just My Socks 详细图文购买教程
 <td align="center">3 核</td>
 <td align="center">2 GB</td>
 <td align="center">40 GB</td>
-<td align="center"><strong>2.5 G</strong></td>
+<td align="center">2.5 G</td>
 <td align="center">2000GB / 月</td>
 <td align="center">$89.99 / 季</td>
 <td align="center"><a href="https://on.affpass.com/go/bwg/88" target="_blank">购买</a></td>
@@ -432,7 +527,7 @@ Just My Socks 详细图文购买教程
 <td align="center">4 核</td>
 <td align="center">4 GB</td>
 <td align="center">80 GB</td>
-<td align="center"><strong>2.5 G</strong></td>
+<td align="center">2.5 G</td>
 <td align="center">3000GB / 月</td>
 <td align="center">$56.99 / 月</td>
 <td align="center"><a href="https://on.affpass.com/go/bwg/89" target="_blank">购买</a></td>
@@ -443,7 +538,7 @@ Just My Socks 详细图文购买教程
 <td align="center">6 核</td>
 <td align="center">8 GB</td>
 <td align="center">160 GB</td>
-<td align="center"><strong>5 G</strong></td>
+<td align="center">5 G</td>
 <td align="center">5000GB / 月</td>
 <td align="center">$86.99 / 月</td>
 <td align="center"><a href="https://on.affpass.com/go/bwg/90" target="_blank">购买</a></td>
@@ -454,7 +549,7 @@ Just My Socks 详细图文购买教程
 <td align="center">8 核</td>
 <td align="center">16 GB</td>
 <td align="center">320 GB</td>
-<td align="center"><strong>5 G</strong></td>
+<td align="center">5 G</td>
 <td align="center">8000GB / 月</td>
 <td align="center">$159.99 / 月</td>
 <td align="center"><a href="https://on.affpass.com/go/bwg/91" target="_blank">购买</a></td>
@@ -465,7 +560,7 @@ Just My Socks 详细图文购买教程
 <td align="center">10 核</td>
 <td align="center">32 GB</td>
 <td align="center">640 GB</td>
-<td align="center"><strong>10 G</strong></td>
+<td align="center">10 G</td>
 <td align="center">10000GB / 月</td>
 <td align="center">$289.99 / 月</td>
 <td align="center"><a href="https://on.affpass.com/go/bwg/92" target="_blank">购买</a></td>
@@ -476,7 +571,7 @@ Just My Socks 详细图文购买教程
 <td align="center">12 核</td>
 <td align="center">64 GB</td>
 <td align="center">1280 GB</td>
-<td align="center"><strong>10 G</strong></td>
+<td align="center">10 G</td>
 <td align="center">12000GB / 月</td>
 <td align="center">$549.99 / 月</td>
 <td align="center"><a href="https://on.affpass.com/go/bwg/93" target="_blank">购买</a></td>
@@ -487,7 +582,7 @@ Just My Socks 详细图文购买教程
 <td align="center">12 核</td>
 <td align="center">64 GB</td>
 <td align="center">1280 GB</td>
-<td align="center"><strong>10 G</strong></td>
+<td align="center">10 G</td>
 <td align="center">15000GB / 月</td>
 <td align="center">$679 / 月</td>
 <td align="center"><a href="https://on.affpass.com/go/bwg/160" target="_blank">购买</a></td>
@@ -498,87 +593,10 @@ Just My Socks 详细图文购买教程
 <td align="center">12 核</td>
 <td align="center">64 GB</td>
 <td align="center">1280 GB</td>
-<td align="center"><strong>10 G</strong></td>
+<td align="center">10 G</td>
 <td align="center">20000GB / 月</td>
 <td align="center">$899 / 月</td>
 <td align="center"><a href="https://on.affpass.com/go/bwg/161" target="_blank">购买</a></td>
-</tr>
-
-<tr>
-<td align="center">-</td>
-<td align="center">-</td>
-<td align="center">-</td>
-<td align="center">-</td>
-<td align="center">-</td>
-<td align="center">-</td>
-<td align="center">-</td>
-<td align="center">-</td>
-</tr>
-
-<tr>
-<td align="center">日本</td>
-<td align="center">2 核</td>
-<td align="center">2 GB</td>
-<td align="center">40 GB</td>
-<td align="center">1.2 G</td>
-<td align="center">500GB / 月</td>
-<td align="center">$89.99 / 月</td>
-<td align="center"><a href="https://on.affpass.com/go/bwg/108" target="_blank">购买</a></td>
-</tr>
-
-<tr>
-<td align="center">日本</td>
-<td align="center">4 核</td>
-<td align="center">4 GB</td>
-<td align="center">80 GB</td>
-<td align="center">1.2 G</td>
-<td align="center">1000GB / 月</td>
-<td align="center">$159.99 / 月</td>
-<td align="center"><a href="https://on.affpass.com/go/bwg/109" target="_blank">购买</a></td>
-</tr>
-
-<tr>
-<td align="center">日本</td>
-<td align="center">6 核</td>
-<td align="center">8 GB</td>
-<td align="center">160 GB</td>
-<td align="center">1.2G</td>
-<td align="center">2000GB / 月</td>
-<td align="center">$299.99 / 月</td>
-<td align="center"><a href="https://on.affpass.com/go/bwg/110" target="_blank">购买</a></td>
-</tr>
-
-<tr>
-<td align="center">日本</td>
-<td align="center">8 核</td>
-<td align="center">16 GB</td>
-<td align="center">320 GB</td>
-<td align="center">1.2 G</td>
-<td align="center">4000GB / 月</td>
-<td align="center">$589.99 / 月</td>
-<td align="center"><a href="https://on.affpass.com/go/bwg/111" target="_blank">购买</a></td>
-</tr>
-
-<tr>
-<td align="center">日本</td>
-<td align="center">10 核</td>
-<td align="center">32768 MB</td>
-<td align="center">640 GB</td>
-<td align="center">1.2 G</td>
-<td align="center">6000GB / 月</td>
-<td align="center">$989.99 / 月</td>
-<td align="center"><a href="https://on.affpass.com/go/bwg/123" target="_blank">购买</a></td>
-</tr>
-
-<tr>
-<td align="center">日本</td>
-<td align="center">12 核</td>
-<td align="center">65536 MB</td>
-<td align="center">1280 GB</td>
-<td align="center">1.2 G</td>
-<td align="center">8000GB / 月</td>
-<td align="center">$1889.99 / 月</td>
-<td align="center"><a href="https://on.affpass.com/go/bwg/125" target="_blank">购买</a></td>
 </tr>
 
 <tr>
@@ -599,7 +617,7 @@ Just My Socks 详细图文购买教程
 <td align="center">20 GB</td>
 <td align="center">1 G</td>
 <td align="center">500GB / 月</td>
-<td align="center">$19.99 / 月</td>
+<td align="center"><strong>$19.99 / 月</strong></td>
 <td align="center"><a href="https://on.affpass.com/go/bwg/114" target="_blank">购买</a></td>
 </tr>
 
@@ -681,97 +699,9 @@ Just My Socks 详细图文购买教程
 </tr>
 
 <tr>
-<td align="center">CN2</td>
-<td align="center">1 核</td>
-<td align="center">1024 MB</td>
-<td align="center">20 GB</td>
-<td align="center">1 G</td>
-<td align="center">1000GB / 月</td>
-<td align="center"><strong>$49.99 / 年</strong></td>
-<td align="center"><a href="https://on.affpass.com/go/bwg/57" target="_blank">购买</a></td>
-</tr>
-
-<tr>
-<td align="center">CN2</td>
-<td align="center">1 核</td>
-<td align="center">2048 MB</td>
-<td align="center">40 GB</td>
-<td align="center">1 G</td>
-<td align="center">2000GB / 月</td>
-<td align="center">$52.99 / 半年</td>
-<td align="center"><a href="https://on.affpass.com/go/bwg/58" target="_blank">购买</a></td>
-</tr>
-
-<tr>
-<td align="center">CN2</td>
-<td align="center">2 核</td>
-<td align="center">4096 MB</td>
-<td align="center">80 GB</td>
-<td align="center">1 G</td>
-<td align="center">3000GB / 月</td>
-<td align="center">$59.99 / 季</td>
-<td align="center"><a href="https://on.affpass.com/go/bwg/59" target="_blank">购买</a></td>
-</tr>
-
-<tr>
-<td align="center">CN2</td>
-<td align="center">2 核</td>
-<td align="center">8 GB</td>
-<td align="center">160 GB</td>
-<td align="center">1 G</td>
-<td align="center">5000GB / 月</td>
-<td align="center">$39.99 / 月</td>
-<td align="center"><a href="https://on.affpass.com/go/bwg/67" target="_blank">购买</a></td>
-</tr>
-
-<tr>
-<td align="center">CN2</td>
-<td align="center">3 核</td>
-<td align="center">16 GB</td>
-<td align="center">320 GB</td>
-<td align="center">1 G</td>
-<td align="center">8000GB / 月</td>
-<td align="center">$79.99 / 月</td>
-<td align="center"><a href="https://on.affpass.com/go/bwg/68" target="_blank">购买</a></td>
-</tr>
-
-<tr>
-<td align="center">CN2</td>
-<td align="center">3 核</td>
-<td align="center">16 GB</td>
-<td align="center">320 GB</td>
-<td align="center">1 G</td>
-<td align="center">12000GB / 月</td>
-<td align="center">$99.99 / 月</td>
-<td align="center"><a href="https://on.affpass.com/go/bwg/106" target="_blank">购买</a></td>
-</tr>
-
-<tr>
-<td align="center">CN2</td>
-<td align="center">3 核</td>
-<td align="center">16 GB</td>
-<td align="center">320 GB</td>
-<td align="center">1 G</td>
-<td align="center">16000GB / 月</td>
-<td align="center">$129.99 / 月</td>
-<td align="center"><a href="https://on.affpass.com/go/bwg/107" target="_blank">购买</a></td>
-</tr>
-
-<tr>
-<td align="center">-</td>
-<td align="center">-</td>
-<td align="center">-</td>
-<td align="center">-</td>
-<td align="center">-</td>
-<td align="center">-</td>
-<td align="center">-</td>
-<td align="center">-</td>
-</tr>
-
-<tr>
 <td align="center">普通</td>
 <td align="center">2 核</td>
-<td align="center">1024 MB</td>
+<td align="center">1G</td>
 <td align="center">20 GB</td>
 <td align="center">1 G</td>
 <td align="center">1 TB / 月</td>
@@ -855,40 +785,7 @@ Just My Socks 详细图文购买教程
 
 <tbody>
 <tr>
-<td align="center"><strong>三网优化</strong></td>
-<td align="center">2 核</td>
-<td align="center">1GB</td>
-<td align="center">20 GB</td>
-<td align="center">2.5G</td>
-<td align="center">1000GB / 月</td>
-<td align="center"><strong>$23.99 / 月</strong></td>
-<td align="center"><a href="https://on.affpass.com/go/bwg/164" target="_blank">购买</a></td>
-</tr>
-
-<tr>
-<td align="center"><strong>限时推荐，普通线路</strong></td>
-<td align="center">1 核</td>
-<td align="center">1GB</td>
-<td align="center">20 GB</td>
-<td align="center">1G</td>
-<td align="center">1000GB / 月</td>
-<td align="center"><strong>$19 / 年</strong></td>
-<td align="center"><a href="https://on.affpass.com/go/bwg/158" target="_blank">购买</a></td>
-</tr>
-
-<tr>
-<td align="center"><strong>限时推荐，日本东京</strong></td>
-<td align="center">2 核</td>
-<td align="center">2GB</td>
-<td align="center">40 GB</td>
-<td align="center">5G</td>
-<td align="center">1000GB / 月</td>
-<td align="center"><strong>$99 / 年</strong></td>
-<td align="center"><a href="https://on.affpass.com/go/bwg/163" target="_blank">购买</a></td>
-</tr>
-
-<tr>
-<td align="center"><strong>限时推荐，CN2 GIA</strong></td>
+<td align="center"><strong>限时特惠，荷兰</strong></td>
 <td align="center">1 核</td>
 <td align="center">1GB</td>
 <td align="center">20 GB</td>
@@ -899,113 +796,14 @@ Just My Socks 详细图文购买教程
 </tr>
 
 <tr>
-<td align="center"><strong>限时推荐，CN2 GIA</strong></td>
-<td align="center">2 核</td>
-<td align="center">2GB</td>
-<td align="center">40 GB</td>
-<td align="center">2.5G</td>
-<td align="center">2000GB / 月</td>
-<td align="center"><strong>$49 / 年</strong></td>
-<td align="center"><a href="https://on.affpass.com/go/bwg/157" target="_blank">购买</a></td>
-</tr>
-
-<tr>
-<td align="center"><strong>限时推荐，CN2 GIA</strong></td>
-<td align="center">1 核</td>
-<td align="center">1GB</td>
-<td align="center">20 GB</td>
-<td align="center">2.5G</td>
-<td align="center">1000GB / 月</td>
-<td align="center"><strong>$53 / 年</strong></td>
-<td align="center"><a href="https://on.affpass.com/go/bwg/149" target="_blank">购买</a></td>
-</tr>
-
-<tr>
-<td align="center"><strong>限时推荐，CN2 GIA</strong></td>
-<td align="center">1 核</td>
-<td align="center">1.5GB</td>
-<td align="center">30 GB</td>
-<td align="center">2.5G</td>
-<td align="center">1500GB / 月</td>
-<td align="center"><strong>$45 / 年</strong></td>
-<td align="center"><a href="https://on.affpass.com/go/bwg/153" target="_blank">购买</a></td>
-</tr>
-
-<tr>
-<td align="center"><strong>限时推荐，CN2 GIA</strong></td>
-<td align="center">1 核</td>
-<td align="center">768MB</td>
-<td align="center">15 GB</td>
-<td align="center">1.5G</td>
-<td align="center">768GB / 月</td>
-<td align="center"><strong>$38 / 年</strong></td>
-<td align="center"><a href="https://on.affpass.com/go/bwg/145" target="_blank">购买</a></td>
-</tr>
-
-<tr>
-<td align="center"><strong>限时推荐，CN2 GIA</strong></td>
-<td align="center">1 核</td>
-<td align="center">512MB</td>
-<td align="center">10 GB</td>
-<td align="center">1G</td>
-<td align="center">500GB / 月</td>
-<td align="center"><strong>$49.99 / 年</strong></td>
-<td align="center"><a href="https://on.affpass.com/go/bwg/94" target="_blank">购买</a></td>
-</tr>
-
-<tr>
-<td align="center"><strong>限时推荐，CN2 GIA</strong></td>
-<td align="center">2 核</td>
-<td align="center">2GB</td>
-<td align="center">40 GB</td>
-<td align="center">2.5G</td>
-<td align="center">1000GB / 月</td>
-<td align="center"><strong>$89.90 / 年</strong></td>
-<td align="center"><a href="https://on.affpass.com/go/bwg/132" target="_blank">购买</a></td>
-</tr>
-
-<tr>
-<td align="center"><strong>限时推荐，日本软银</strong></td>
-<td align="center">2 核</td>
-<td align="center">2GB</td>
-<td align="center">40 GB</td>
-<td align="center">2.5G</td>
-<td align="center">2000GB / 月</td>
-<td align="center"><strong>$79.99 / 年</strong></td>
-<td align="center"><a href="https://on.affpass.com/go/bwg/146" target="_blank">购买</a></td>
-</tr>
-
-<tr>
 <td align="center">普通</td>
 <td align="center">2 核</td>
-<td align="center">1024 MB</td>
+<td align="center">1G</td>
 <td align="center">20 GB</td>
 <td align="center">1 G</td>
 <td align="center">1 TB / 月</td>
 <td align="center"><strong>$49.99 / 年</strong></td>
 <td align="center"><a href="https://on.affpass.com/go/bwg/44" target="_blank">购买</a></td>
-</tr>
-
-<tr>
-<td align="center">CN2</td>
-<td align="center">1 核</td>
-<td align="center">1024 MB</td>
-<td align="center">20 GB</td>
-<td align="center">1 G</td>
-<td align="center">1000GB / 月</td>
-<td align="center"><strong>$49.99 / 年</strong></td>
-<td align="center"><a href="https://on.affpass.com/go/bwg/57" target="_blank">购买</a></td>
-</tr>
-
-<tr>
-<td align="center">CN2 GIA</td>
-<td align="center">2 核</td>
-<td align="center">1 GB</td>
-<td align="center">20 GB</td>
-<td align="center"><strong>2.5 G</strong></td>
-<td align="center">1000GB / 月</td>
-<td align="center"><strong>$49.99 / 季</strong></td>
-<td align="center"><a href="https://on.affpass.com/go/bwg/87" target="_blank">购买</a></td>
 </tr>
 
 <tr>
@@ -1015,14 +813,58 @@ Just My Socks 详细图文购买教程
 <td align="center">20 GB</td>
 <td align="center">1 G</td>
 <td align="center">500GB / 月</td>
-<td align="center">$19.99 / 月</td>
+<td align="center"><strong>$19.99 / 月</strong></td>
 <td align="center"><a href="https://on.affpass.com/go/bwg/114" target="_blank">购买</a></td>
+</tr>
+
+<tr>
+<td align="center">CN2 GIA</td>
+<td align="center">2 核</td>
+<td align="center">1 GB</td>
+<td align="center">20 GB</td>
+<td align="center">2.5 G</td>
+<td align="center">1000GB / 月</td>
+<td align="center"><strong>$49.99 / 季</strong></td>
+<td align="center"><a href="https://on.affpass.com/go/bwg/87" target="_blank">购买</a></td>
+</tr>
+
+<tr>
+<td align="center">美国三网优化</td>
+<td align="center">2 核</td>
+<td align="center">1GB</td>
+<td align="center">20 GB</td>
+<td align="center">2.5G</td>
+<td align="center">1000GB / 月</td>
+<td align="center"><strong>$65.89 / 季</strong></td>
+<td align="center"><a href="https://on.affpass.com/go/bwg/164" target="_blank">购买</a></td>
+</tr>
+
+<tr>
+<td align="center">新加坡</td>
+<td align="center">2 核</td>
+<td align="center">2G</td>
+<td align="center">40 GB</td>
+<td align="center">1.5 G</td>
+<td align="center">500GB / 月</td>
+<td align="center"><strong>$49.99 / 月</strong></td>
+<td align="center"><a href="https://on.affpass.com/go/bwg/173" target="_blank">购买</a></td>
+</tr>
+
+<tr>
+<td align="center">日本大阪</td>
+<td align="center">2 核</td>
+<td align="center">2 GB</td>
+<td align="center">40 GB</td>
+<td align="center">1.5G</td>
+<td align="center">500GB / 月</td>
+<td align="center"><strong>$49.99 / 月</strong></td>
+<td align="center"><a href="https://on.affpass.com/go/bwg/134" target="_blank">购买</a></td>
 </tr>
 
 <tr>
 <td align="center">香港</td>
 <td align="center">2 核</td>
-<td align="center">2048 MB</td>
+<td align="center">2G</td>
 <td align="center">40 GB</td>
 <td align="center">1 G</td>
 <td align="center">500GB / 月</td>
@@ -1036,33 +878,27 @@ Just My Socks 详细图文购买教程
 <p>没有找到合适的套餐？你可以前往官网详细查看：<a href="https://on.affpass.com/go/bwg" target="_blank">https://bwh89.net/cart.php</a></p>
 
 <p>哪个套餐好？<br />
-一般来说，<strong>推荐购买 香港线路</strong> 或 <strong>CN2 GIA 线路</strong>，或者哪个便宜选择那个，说着当然如果你使用量比较多或者想要分享给同学和朋友一起用的话，选择合适的套餐即可。又或者你土豪的话，选择最贵的也行。</p>
+<strong>VPS 速度：香港线路 &gt; 新加坡 ~ 日本线路 &gt; 美国三网优化 ~ CN2 GIA 线路 ~ (迪拜线路) &gt; 普通线路</strong></p>
 
-<p><strong>VPS 速度：香港线路 &gt; 日本线路 &gt; CN2 GIA 线路 &gt; CN2 线路 &gt; 普通线路</strong></p>
+<p>一般来说，<strong>追求速度推荐购买 香港线路，新加坡，日本线路</strong>，综合推荐 <strong>CN2 GIA 线路</strong>，或者哪个便宜选择那个，说着当然如果你使用量比较多或者想要分享给同学和朋友一起用的话，选择合适的套餐即可。又或者你土豪的话，选择最贵的也行。</p>
 
-<p><strong>香港套餐 VPS 的速度最快。</strong> 如果你非常在乎速度的话，建议购买香港线路的 VPS，当然，但价格贵，流量相对其他套餐来说也是比较少的……退一步的选择是 <code>CN2 GIA</code> 线路，这个线路的速度也比较好。</p>
+<p><strong>香港套餐 VPS 的速度最快。</strong> 如果你非常在乎速度的话，建议购买香港线路的 VPS，当然，但价格贵，流量相对其他套餐来说也是比较少的……毫无疑问！绝对的一分钱一分货</p>
 
-<p>线路是比较重要的，像香港和 CN2 GIA 线路到晚上一般不会怎么炸，普通线路的到了晚上可能会出现很慢慢的感觉。</p>
+<p>综合推荐的选择是 <code>CN2 GIA</code> 线路或者 <code>迪拜路线</code>，这个线路的速度也比较好，可切换不同位置的机房</p>
+
+<p>线路是最为重要的，像香港，新加坡，日本，美国三网优化，CN2 GIA 线路到晚上一般不会怎么炸，普通线路的到了晚上可能会出现很慢慢的感觉。</p>
 
 <p>我本人比较推荐 <code>CN2 GIA</code> 线路，稳定性，速度与价格适中选择。</p>
 
 <p>当然啦！如果你觉得价格太贵了，推荐你查看一下 
 
 
-<a href="https://justmysocks.xyz/justmysocks-v2ray/" target="_blank">
+<a href="https://bwgjms.com/post/how-to-buy-justmysocks/" target="_blank">
 Just My Socks  
 </a>
 ，搬瓦工官方出品的代理服务，优质的 CN2 GIA 线路，<strong>每月仅需 $2.88 起！</strong>再也不用自己折腾搭建了，<strong>最最最最重要的是：被墙自动换 IP，无须担心 IP 被墙！</strong></p>
 
-<p>Just My Socks 购买教程在这里：
-
-
-<a href="https://justmysocks.xyz/justmysocks-v2ray/" target="_blank">
-Just My Socks 购买及使用  
-</a>
-</p>
-
-<p>毫无疑问！绝对的一分钱一分货。</p>
+<p>Just My Socks 购买教程在这里：<a href="https://github.com/233boy/v2ray/wiki/justmysocks详细图文购买教程" target="_blank">Just My Socks 详细图文购买教程</a></p>
 
 <blockquote>
 <p>如果出现 out of stock 这样的提示，那就是这个套餐卖完了，选择其他套餐即可。</p>
@@ -1081,15 +917,21 @@ Just My Socks 购买及使用
 
 <p>说明一下，在Billing Cycle选项那里选择：<code>$xxxx USD Annually</code>，按年付的意思</p>
 
-<p><strong>推荐按年付，比按月付最高可省55%的钱</strong></p>
+<p><strong>推荐按年付，比按月付最高可省55%的钱（不满意可退款不用担心</strong></p>
 
-<p>如果你选择购买 <code>CN2 GIA</code> 的线路</p>
+<p>如果你选择购买 <code>CN2 GIA</code> 或 <code>迪拜路线</code> 的线路，推荐使用 JP xxx 位置机房，地理位置相对比较好</p>
 
-<p>在添加到购物车的时候，<code>Location</code> 的选项，可以选择 <code>JP - Equinix Osaka Softbank (JPOS_1)</code></p>
+<p>备注，香港线路，新加坡，日本线路，美国三网优化的套餐不能切换到不同位置的机房，但是线路本身绝对是同区域最优质的，这点不用担心，毕竟价格摆在这</p>
 
-<p>这样来就是使用日本软银线路</p>
+<p>在添加到购物车的时候，<code>Location</code> 的选项，可以选择 <code>JP xxx</code> 或者 DC6</p>
 
-<p>然后点击<code>Add To Cart</code></p>
+<p>说一下推荐的线路位置：</p>
+
+<p>JP - Equinix TY8 Tokyo (JPTY_1) （推荐选择这个，但迪拜线路没这<br />
+JP - Equinix Osaka Softbank (JPOS_1) （备选<br />
+US - Los Angeles DC6 CN2GIA (USCA_6) （综合 CN2 GIA，但是在美国</p>
+
+<p>然后点击 <code>Add To Cart</code></p>
 
 <h2 id="结算">结算</h2>
 
